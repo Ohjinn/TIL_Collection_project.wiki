@@ -9,3 +9,5 @@
 const **member_CodingPeople** = `["서지희", "장호진", "윤영현", "이한솔"]`
 
 ***
+
+url : http://ohjinn.shop/
